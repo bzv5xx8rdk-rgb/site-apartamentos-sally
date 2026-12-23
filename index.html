@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset=utf-8><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sally • Entre o mar e a serra</title>
+<link rel=stylesheet href="style.css">
+<body>
+<svg style="position:absolute;width:0;height:0"><defs>
+<symbol id="sun" viewBox="0 0 56 48"><path d="M12 30a16 16 0 0 1 32 0M28 0v9m-11-7 3 8M7 8l6 7M1 18l8 3M39 2l-3 8m13-2-6 7m12 3-8 3M1 31q7-5 18 0t18 0t18 0M3 37q7-5 17 0t17 0t16 0M10 41q9 0 13 3t20-3"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol></defs></svg>
+<main><section id="home">
+<picture class="on"><source media="(max-width:650px)" srcset="rio-m.webp"><img src="rio.webp" fetchpriority="high" alt=""></picture>
+<picture><source media="(max-width:650px)" srcset="serra-m.webp"><img src="serra.webp" alt=""></picture>
+<header><a href="#home" class="brand"><svg><use href="#sun"/></svg>Sally</a>
+<nav><a href="#hospedagens" data-t="0"></a><a href="#sally" data-t="1"></a></nav>
+<details><summary><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.7" ry="10"/><path d="M2 12h20"/></svg><span>PT</span><svg viewBox="0 0 16 16"><path d="m3 6 5 5 5-5"/></svg></summary><div><button lang="pt">Português</button><button lang="en">English</button><button lang="fr">Français</button></div></details>
+<button id="menu" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 26 26"><path d="M0 9h26M0 17h26"/></svg></button></header>
+<div class="intro"><h1 data-t="2"></h1><a class="cta" href="#hospedagens"><span data-t="3"></span><svg><use href="#arrow"/></svg></a></div>
+<div class="bar"><div class="location"><svg viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg><span aria-live="polite"></span></div>
+<div class="controls"><button id="pause"><svg viewBox="0 0 20 20"><path d="M7 4v12m6-12v12"/></svg></button><span id="count">01</span><div class="line"></div>02<button class="round prev"><svg><use href="#arrow"/></svg></button><button class="round next"><svg><use href="#arrow"/></svg></button></div></div>
+</section>
+<section id="hospedagens"><h2 data-t="0"></h2><p data-t="4"></p><div id="list"></div></section>
+<section id="sally" aria-labelledby="host-title">
+  <div class="host-layout">
+    <div class="host-copy">
+      <h2 id="host-title"></h2>
+      <div class="story"></div>
+      <blockquote></blockquote>
+    </div>
+  </div>
+</section></main>
+<footer>Sally<a href="#home"><span data-t="6"></span><svg><use href="#arrow"/></svg></a></footer>
+<dialog><button class="round" id="close">×</button><img alt=""><div></div></dialog>
+<script src="sally.js"></script><script src="app.js"></script></body></html>
